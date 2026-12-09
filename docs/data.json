@@ -1,24 +1,7 @@
 {
- "updated": "2026-12-08T17:45:44.408Z",
- "usdtry": 51.04119873046875,
+ "updated": "2026-12-09T03:19:50.031Z",
+ "usdtry": 51.0635986328125,
  "rows": [
-  {
-   "name": "Altın (Ons)",
-   "sym": "GC=F",
-   "tip": "Emtia",
-   "s1": 20,
-   "s4": 60,
-   "common": 44,
-   "sig": "—",
-   "secondBuy": false,
-   "warrant": false,
-   "risk": 25,
-   "rsi": 50,
-   "adx": 15,
-   "relVol": 0.43,
-   "close": 3798.4,
-   "gram": 6233.22
-  },
   {
    "name": "PETKM",
    "sym": "PETKM.IS",
@@ -66,6 +49,23 @@
    "adx": 41,
    "relVol": 0.65,
    "close": 31.06
+  },
+  {
+   "name": "Altın (Ons)",
+   "sym": "GC=F",
+   "tip": "Emtia",
+   "s1": 0,
+   "s4": 60,
+   "common": 36,
+   "sig": "—",
+   "secondBuy": false,
+   "warrant": false,
+   "risk": 21,
+   "rsi": 49,
+   "adx": 11,
+   "relVol": 0.26,
+   "close": 3788.9,
+   "gram": 6220.36
   },
   {
    "name": "EKGYO",
@@ -292,6 +292,22 @@
    "close": 73.8
   },
   {
+   "name": "WTI",
+   "sym": "CL=F",
+   "tip": "Emtia",
+   "s1": 20,
+   "s4": 30,
+   "common": 26,
+   "sig": "—",
+   "secondBuy": false,
+   "warrant": false,
+   "risk": 23,
+   "rsi": 48,
+   "adx": 14,
+   "relVol": 0.03,
+   "close": 81.99
+  },
+  {
    "name": "ASELS",
    "sym": "ASELS.IS",
    "tip": "BIST",
@@ -365,11 +381,11 @@
    "sig": "—",
    "secondBuy": false,
    "warrant": false,
-   "risk": 31,
-   "rsi": 43,
-   "adx": 18,
-   "relVol": 0.62,
-   "close": 45.24
+   "risk": 26,
+   "rsi": 47,
+   "adx": 23,
+   "relVol": 0.22,
+   "close": 45.22
   },
   {
    "name": "BRSAN",
@@ -386,38 +402,6 @@
    "adx": 37,
    "relVol": 0.92,
    "close": 636
-  },
-  {
-   "name": "Brent",
-   "sym": "BZ=F",
-   "tip": "Emtia",
-   "s1": 10,
-   "s4": 30,
-   "common": 22,
-   "sig": "—",
-   "secondBuy": false,
-   "warrant": false,
-   "risk": 22,
-   "rsi": 42,
-   "adx": 18,
-   "relVol": 1.3,
-   "close": 89.65
-  },
-  {
-   "name": "WTI",
-   "sym": "CL=F",
-   "tip": "Emtia",
-   "s1": 10,
-   "s4": 30,
-   "common": 22,
-   "sig": "—",
-   "secondBuy": false,
-   "warrant": false,
-   "risk": 27,
-   "rsi": 42,
-   "adx": 21,
-   "relVol": 0.83,
-   "close": 81.54
   },
   {
    "name": "HEKTS",
@@ -498,6 +482,22 @@
    "adx": 24,
    "relVol": 0.73,
    "close": 330
+  },
+  {
+   "name": "Brent",
+   "sym": "BZ=F",
+   "tip": "Emtia",
+   "s1": 10,
+   "s4": 20,
+   "common": 16,
+   "sig": "—",
+   "secondBuy": false,
+   "warrant": false,
+   "risk": 29,
+   "rsi": 28,
+   "adx": 17,
+   "relVol": 0.01,
+   "close": 88.07
   },
   {
    "name": "ENKAI",
