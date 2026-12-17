@@ -1,23 +1,7 @@
 {
- "updated": "2026-12-17T18:01:03.362Z",
- "usdtry": 51.297298431396484,
+ "updated": "2026-12-17T22:22:36.379Z",
+ "usdtry": 51.307098388671875,
  "rows": [
-  {
-   "name": "WTI",
-   "sym": "CL=F",
-   "tip": "Emtia",
-   "s1": 60,
-   "s4": 60,
-   "common": 60,
-   "sig": "İZLE",
-   "secondBuy": false,
-   "warrant": false,
-   "risk": 17,
-   "rsi": 68,
-   "adx": 42,
-   "relVol": 1.84,
-   "close": 80.56
-  },
   {
    "name": "PGSUS",
    "sym": "PGSUS.IS",
@@ -51,8 +35,8 @@
    "close": 392.25
   },
   {
-   "name": "Brent",
-   "sym": "BZ=F",
+   "name": "WTI",
+   "sym": "CL=F",
    "tip": "Emtia",
    "s1": 50,
    "s4": 50,
@@ -60,11 +44,11 @@
    "sig": "İZLE",
    "secondBuy": false,
    "warrant": false,
-   "risk": 14,
-   "rsi": 73,
-   "adx": 49,
-   "relVol": 1.48,
-   "close": 87.16
+   "risk": 18,
+   "rsi": 69,
+   "adx": 43,
+   "relVol": 0.36,
+   "close": 80.64
   },
   {
    "name": "OYAKC",
@@ -131,6 +115,22 @@
    "close": 287.25
   },
   {
+   "name": "Brent",
+   "sym": "BZ=F",
+   "tip": "Emtia",
+   "s1": 50,
+   "s4": 40,
+   "common": 44,
+   "sig": "—",
+   "secondBuy": false,
+   "warrant": false,
+   "risk": 16,
+   "rsi": 76,
+   "adx": 52,
+   "relVol": 0.17,
+   "close": 87.46
+  },
+  {
    "name": "AKBNK",
    "sym": "AKBNK.IS",
    "tip": "BIST",
@@ -166,34 +166,18 @@
    "name": "Altın (Ons)",
    "sym": "GC=F",
    "tip": "Emtia",
-   "s1": 75,
-   "s4": 20,
-   "common": 42,
+   "s1": 60,
+   "s4": 25,
+   "common": 39,
    "sig": "—",
    "secondBuy": false,
    "warrant": false,
-   "risk": 11,
-   "rsi": 67,
-   "adx": 22,
-   "relVol": 2.16,
-   "close": 3728.2,
-   "gram": 6148.72
-  },
-  {
-   "name": "Gümüş",
-   "sym": "SI=F",
-   "tip": "Emtia",
-   "s1": 75,
-   "s4": 20,
-   "common": 42,
-   "sig": "—",
-   "secondBuy": false,
-   "warrant": false,
-   "risk": 20,
-   "rsi": 65,
-   "adx": 29,
-   "relVol": 1.1,
-   "close": 43.72
+   "risk": 12,
+   "rsi": 56,
+   "adx": 26,
+   "relVol": 0.47,
+   "close": 3714.2,
+   "gram": 6126.8
   },
   {
    "name": "SAHOL",
@@ -338,6 +322,22 @@
    "adx": 26,
    "relVol": 0.52,
    "close": 1.25
+  },
+  {
+   "name": "Gümüş",
+   "sym": "SI=F",
+   "tip": "Emtia",
+   "s1": 60,
+   "s4": 10,
+   "common": 30,
+   "sig": "—",
+   "secondBuy": false,
+   "warrant": false,
+   "risk": 21,
+   "rsi": 58,
+   "adx": 31,
+   "relVol": 0.26,
+   "close": 43.61
   },
   {
    "name": "PETKM",
