@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T15:43:44.307Z",
- "usdtry": 51.6431999206543,
+ "updated": "2026-12-29T00:28:42.781Z",
+ "usdtry": 51.6531982421875,
  "rows": [
   {
    "name": "ISCTR",
@@ -147,22 +147,6 @@
    "close": 57.25
   },
   {
-   "name": "Brent",
-   "sym": "BZ=F",
-   "tip": "Emtia",
-   "s1": 20,
-   "s4": 50,
-   "common": 38,
-   "sig": "—",
-   "secondBuy": false,
-   "warrant": false,
-   "risk": 14,
-   "rsi": 35,
-   "adx": 25,
-   "relVol": 1.5,
-   "close": 87.3
-  },
-  {
    "name": "SISE",
    "sym": "SISE.IS",
    "tip": "BIST",
@@ -291,20 +275,20 @@
    "close": 77.95
   },
   {
-   "name": "Gümüş",
-   "sym": "SI=F",
+   "name": "Brent",
+   "sym": "BZ=F",
    "tip": "Emtia",
-   "s1": 40,
-   "s4": 20,
+   "s1": 10,
+   "s4": 40,
    "common": 28,
    "sig": "—",
    "secondBuy": false,
    "warrant": false,
-   "risk": 22,
-   "rsi": 49,
-   "adx": 13,
-   "relVol": 0.87,
-   "close": 42.08
+   "risk": 17,
+   "rsi": 47,
+   "adx": 19,
+   "relVol": 0.04,
+   "close": 87.99
   },
   {
    "name": "GUBRF",
@@ -339,39 +323,6 @@
    "close": 14.72
   },
   {
-   "name": "Altın (Ons)",
-   "sym": "GC=F",
-   "tip": "Emtia",
-   "s1": 35,
-   "s4": 20,
-   "common": 26,
-   "sig": "—",
-   "secondBuy": false,
-   "warrant": false,
-   "risk": 15,
-   "rsi": 44,
-   "adx": 23,
-   "relVol": 1,
-   "close": 3607.3,
-   "gram": 5989.44
-  },
-  {
-   "name": "WTI",
-   "sym": "CL=F",
-   "tip": "Emtia",
-   "s1": 20,
-   "s4": 30,
-   "common": 26,
-   "sig": "—",
-   "secondBuy": false,
-   "warrant": false,
-   "risk": 19,
-   "rsi": 28,
-   "adx": 24,
-   "relVol": 2.06,
-   "close": 79.42
-  },
-  {
    "name": "TOASO",
    "sym": "TOASO.IS",
    "tip": "BIST",
@@ -386,6 +337,38 @@
    "adx": 19,
    "relVol": 0.66,
    "close": 287
+  },
+  {
+   "name": "Gümüş",
+   "sym": "SI=F",
+   "tip": "Emtia",
+   "s1": 30,
+   "s4": 20,
+   "common": 24,
+   "sig": "—",
+   "secondBuy": false,
+   "warrant": false,
+   "risk": 16,
+   "rsi": 56,
+   "adx": 13,
+   "relVol": 0.07,
+   "close": 42.26
+  },
+  {
+   "name": "WTI",
+   "sym": "CL=F",
+   "tip": "Emtia",
+   "s1": 10,
+   "s4": 30,
+   "common": 22,
+   "sig": "—",
+   "secondBuy": false,
+   "warrant": false,
+   "risk": 14,
+   "rsi": 40,
+   "adx": 19,
+   "relVol": 0.09,
+   "close": 80.05
   },
   {
    "name": "FROTO",
@@ -450,6 +433,23 @@
    "adx": 16,
    "relVol": 1.7,
    "close": 80.85
+  },
+  {
+   "name": "Altın (Ons)",
+   "sym": "GC=F",
+   "tip": "Emtia",
+   "s1": 20,
+   "s4": 20,
+   "common": 20,
+   "sig": "—",
+   "secondBuy": false,
+   "warrant": false,
+   "risk": 13,
+   "rsi": 52,
+   "adx": 23,
+   "relVol": 0.13,
+   "close": 3616.4,
+   "gram": 6005.71
   },
   {
    "name": "BIMAS",
