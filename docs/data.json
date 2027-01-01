@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T20:51:40.743Z",
- "usdtry": 51.832000732421875,
+ "updated": "2027-01-01T14:36:51.734Z",
+ "usdtry": 51.83639144897461,
  "rows": [
   {
    "name": "ISCTR",
@@ -355,24 +355,8 @@
    "close": 1.35
   },
   {
-   "name": "WTI",
-   "sym": "CL=F",
-   "tip": "Emtia",
-   "s1": 60,
-   "s4": 50,
-   "common": 54,
-   "sig": "İZLE",
-   "secondBuy": false,
-   "warrant": false,
-   "risk": 13,
-   "rsi": 62,
-   "adx": 37,
-   "relVol": 0.1,
-   "close": 80.7
-  },
-  {
-   "name": "Gümüş",
-   "sym": "SI=F",
+   "name": "Brent",
+   "sym": "BZ=F",
    "tip": "Emtia",
    "s1": 60,
    "s4": 40,
@@ -381,10 +365,10 @@
    "secondBuy": false,
    "warrant": false,
    "risk": 24,
-   "rsi": 60,
-   "adx": 29,
-   "relVol": 0.03,
-   "close": 42.67
+   "rsi": 74,
+   "adx": 42,
+   "relVol": 0.17,
+   "close": 90.26
   },
   {
    "name": "OYAKC",
@@ -403,8 +387,8 @@
    "close": 17
   },
   {
-   "name": "Brent",
-   "sym": "BZ=F",
+   "name": "Gümüş",
+   "sym": "SI=F",
    "tip": "Emtia",
    "s1": 60,
    "s4": 30,
@@ -412,11 +396,27 @@
    "sig": "—",
    "secondBuy": false,
    "warrant": false,
-   "risk": 23,
-   "rsi": 74,
-   "adx": 43,
-   "relVol": 0.01,
-   "close": 90.16
+   "risk": 24,
+   "rsi": 57,
+   "adx": 28,
+   "relVol": 0.54,
+   "close": 42.54
+  },
+  {
+   "name": "WTI",
+   "sym": "CL=F",
+   "tip": "Emtia",
+   "s1": 60,
+   "s4": 30,
+   "common": 42,
+   "sig": "—",
+   "secondBuy": false,
+   "warrant": false,
+   "risk": 14,
+   "rsi": 61,
+   "adx": 36,
+   "relVol": 0.44,
+   "close": 80.64
   },
   {
    "name": "KONTR",
@@ -508,12 +508,12 @@
    "sig": "—",
    "secondBuy": false,
    "warrant": false,
-   "risk": 13,
+   "risk": 12,
    "rsi": 58,
-   "adx": 25,
-   "relVol": 0.03,
-   "close": 3587.8,
-   "gram": 5978.84
+   "adx": 24,
+   "relVol": 0.47,
+   "close": 3588.9,
+   "gram": 5981.18
   },
   {
    "name": "BRSAN",
